@@ -1,4 +1,4 @@
-package com.example.test2.domain.memberentity;
+package com.example.test2.domain.member;
 
 import jakarta.persistence.*;
 import lombok.Getter;

@@ -1,6 +1,6 @@
 package com.example.test2.service;
 
-import com.example.test2.domain.memberentity.Member;
+import com.example.test2.domain.member.Member;
 import com.example.test2.repository.MemberRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
@@ -29,12 +29,10 @@ public class MemberService {
             throw new IllegalStateException("이미 존재하는 회원입니다.");
         }
     }
-
     //회원 단건 조회
-
-
-    public Member find(Long id) {}
-        memberRepository.findOne(member.getId());
+    public Member findOne(Long memberId) {
+        return memberRepository.findOne(memberId);
+    }
     //회원 목록 조회
     public List<Member> findMembers() {
         return memberRepository.findAll();}

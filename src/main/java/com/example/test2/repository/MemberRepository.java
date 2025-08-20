@@ -1,15 +1,11 @@
 package com.example.test2.repository;
 
-import com.example.test2.domain.memberentity.Member;
+import com.example.test2.domain.member.Member;
 import jakarta.persistence.EntityManager;
 import lombok.AllArgsConstructor;
-import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Repository;
-import org.springframework.transaction.annotation.Transactional;
 
 import java.util.List;
-
-import static org.springframework.data.jpa.domain.AbstractPersistable_.id;
 
 @Repository
 @AllArgsConstructor
